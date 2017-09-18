@@ -29,8 +29,11 @@ DESCRIÇÃO:| O sistema em momento algum, apresenta a opção de cancelamento e 
 **Classe:** TicketMachine
  
 _Não existe mensagem de aviso de quanto o usuário deve inserir caso o valor dê inválido._
+
 **Categoria:** omissão
-**Severidade:* Média
+
+**Severidade:** Média
+
 
 **Correção:**
 
@@ -54,9 +57,13 @@ _Não existe mensagem de aviso de quanto o usuário deve inserir caso o valor d�
 ***
 
 **Classe:** TicketMachine 
+
 _Se cliente não souber que deve solicitar o troco, não receberá de volta o dinheiro. Deve haver uma mensagem avisando._
+
 **Categoria:** omissão
+
 **Severidade:** Alta
+
 
 **Correção:**
   `  public String imprimir() throws SaldoInsuficienteException {`
@@ -75,9 +82,13 @@ _Se cliente não souber que deve solicitar o troco, não receberá de volta o di
 ***
 
 **Classe: **TicketMachine
+
 _O Caso de Uso solicitar Bilhete, não está de acordo com o que é descrito em seu documento, e nem com seu objetivo, o que ele proporciona é a visualização do Saldo_
+
 **Categoria:** Insistência
+
 **Severidade:** Média
+
 
 **Correção:**
 `class Bilhete {    `
@@ -109,9 +120,13 @@ _O Caso de Uso solicitar Bilhete, não está de acordo com o que é descrito em 
 ***
 
 **Classe: **TicketMachine 
+
 _Falta método setSaldo()na classe TicketMachine_
+
 **Categoria:** omissão
+
 **Severidade:** Alta
+
 
 **Correção:**
    ` public void setSaldo(int saldo) {`
@@ -121,9 +136,13 @@ _Falta método setSaldo()na classe TicketMachine_
 ***
 
 **Classe:** TicketMachine
+
 _O sistema não atende aos requisitos, não informa ao usuário se o saldo é insuficiente para compra de cartão._
+
 **Categoria:** Comissão
+
 **Severidade:** Alta
+
 
 **Correção:**
 `public String imprimir() throws SaldoInsuficienteException {`
@@ -140,9 +159,13 @@ _O sistema não atende aos requisitos, não informa ao usuário se o saldo é in
 ***
 
 **Classe:** TicketMachine
+
 _O sistema não atende aos requisitos, deveria reiniciar a nova tela quando a nota fosse retirada, mas ela não tem essa validação._
+
 **Categoria:** Comissão
+
 **Severidade:** Alta
+
 
 **Correção:**
 `public void inserir(int amount) throws PapelMoedaInvalidaException {`
@@ -181,9 +204,13 @@ _O sistema não atende aos requisitos, deveria reiniciar a nova tela quando a no
 ***
 
 **Classe: **Troco
+
 _Variável valor não recebe alteração durante a execução do loop imopactanto a lógica do programa como todo pois não tinha andamento_
+
 **Categoria:** Controle e Desempenho
+
 **Severidade:** Alta
+
 
 **Correção:**
  `public Troco(int valor) {`
@@ -198,9 +225,13 @@ _Variável valor não recebe alteração durante a execução do loop imopactant
 ***
 
 **Classe: **Troco 
+
 _A variável de controle count é zerada ao final de cada bloco não permitindo que o valor seja passado para o próximo while_
+
 **Categoria:** Computação
+
 **Severidade:** Alta
+
 
 **Correção:**
  `papeisMoeda[5] = new PapelMoeda(100, count);`
@@ -213,10 +244,13 @@ _A variável de controle count é zerada ao final de cada bloco não permitindo 
 ***
 
 **Classe:** Troco 
-_O sistema necessita de um vetor com 6 posições para armazenar cada valor de moeda. O Vetor foi inicializado com 7 posições_
-_e somente 6 tratadas durante a lógica _
+
+_O sistema necessita de um vetor com 6 posições para armazenar cada valor de moeda. O Vetor foi inicializado com 7 posições e somente 6 tratadas durante a lógica _
+
 **Categoria:** Computação e Dados
+
 **Severidade:** Baixa
+
 
 **Correção:**
   `public Troco(int valor) {`
@@ -226,9 +260,13 @@ _e somente 6 tratadas durante a lógica _
 ***
 
 **Classe:** Troco 
+
 _O sistema necessita de um vetor com 6 posições para armazenar cada valor de moeda. Somente 5 posições foram tratadas [6-1] fazendo com que a posição 0 seja null_
+
 **Categoria:** Comissão e Dados
+
 **Severidade:** Média
+
 
 **Correção:**
 ` ...`
@@ -244,9 +282,13 @@ _O sistema necessita de um vetor com 6 posições para armazenar cada valor de m
 ***
 
 **Classe:** Troco 
+
 _Lógica de iteração errada pois o i adiciona valor saindo do limite do vetor não trazendo retorno no loop_
+
 **Categoria:** Computação
+
 **Severidade:** Alta
+
 
 **Correção:**
 `public boolean hasNext() {`
@@ -256,6 +298,10 @@ _Lógica de iteração errada pois o i adiciona valor saindo do limite do vetor 
 ***
 
 **Classe:** Ticket Machine 
+
 _Método não definido_
+
 **Categoria:** Inicialização
+
 **Severidade:** Baixa
+
