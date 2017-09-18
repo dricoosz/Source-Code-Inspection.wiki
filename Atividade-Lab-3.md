@@ -21,7 +21,7 @@ Não existe mensagem de aviso de quanto o usuário deve inserir caso o valor dê
 Categoria: omissão
 Severidade: média
 
-Correção:
+## Código Correção:
 public void inserir(int quantia) throws PapelMoedaInvalidaException {
         boolean achou = false;
         for (int i = 0; i < papelMoeda.length && !achou; i++) {
@@ -44,7 +44,7 @@ Se cliente não souber que deve solicitar o troco, não receberá de volta o din
 Categoria: omissão
 Severidade: alta
 
-Correção:
+## Código Correção:
     public String imprimir() throws SaldoInsuficienteException {
         if (saldo < valor) {
             throw new SaldoInsuficienteException();
@@ -63,7 +63,7 @@ O Caso de Uso solicitar Bilhete, não está de acordo com o que é descrito em s
 Categoria: Insistência
 Severidade: Média
 
-Correção:
+## Código Correção:
 class Bilhete {    
         
     protected int bilhete;      
@@ -95,7 +95,7 @@ Falta método setSaldo()na classe TicketMachine
 Categoria: omissão
 Severidade: alta
 
-Correção:
+## Código Correção:
     public void setSaldo(int saldo) {
         this.saldo = saldo;
     }
@@ -105,7 +105,7 @@ O sistema não atende aos requisitos, não informa ao usuário se o saldo é ins
 Categoria: Comissão
 Severidade: Alta
 
-Correção:
+## Código Correção:
 public String imprimir() throws SaldoInsuficienteException {
         if (saldo < valor) {
             System.out.println("O saldo é insuficiente!\n");
@@ -123,7 +123,7 @@ O sistema não atende aos requisitos, deveria reiniciar a nova tela quando a not
 Categoria: Comissão
 Severidade: Alta
 
-Correção:
+## Código Correção:
 public void inserir(int amount) throws PapelMoedaInvalidaException {
         boolean achou = false;
         int dinheiro = -1;
