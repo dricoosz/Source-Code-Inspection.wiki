@@ -228,9 +228,9 @@ Lógica de iteração errada pois o i adiciona valor saindo do limite do vetor n
 Categoria: Computação
 Severidade: Alta
 
-> public boolean hasNext() {
->             for (int i = 6; i >= 0; i--) {
->  ...
+public boolean hasNext() {
+   for (int i = 6; i >= 0; i--) {
+ ...
 
 
 ***
