@@ -22,7 +22,7 @@ Categoria: omissão
 Severidade: média
 
 Correção:
-    public void inserir(int quantia) throws PapelMoedaInvalidaException {
+public void inserir(int quantia) throws PapelMoedaInvalidaException {
         boolean achou = false;
         for (int i = 0; i < papelMoeda.length && !achou; i++) {
             if (papelMoeda[1] == quantia) {
@@ -36,8 +36,8 @@ Correção:
         if (!achou) {
             throw new PapelMoedaInvalidaException();
         }
-        this.setSaldo(this.saldo + quantia);               
-    }      
+        this.setSaldo(this.saldo + quantia);
+}
 
 Classe: TicketMachine 
 Se cliente não souber que deve solicitar o troco, não receberá de volta o dinheiro. Deve haver uma mensagem avisando.
