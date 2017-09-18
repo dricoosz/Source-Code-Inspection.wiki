@@ -21,6 +21,7 @@ Não existe mensagem de aviso de quanto o usuário deve inserir caso o valor dê
 Categoria: omissão
 Severidade: média
 
+Correção:
     public void inserir(int quantia) throws PapelMoedaInvalidaException {
         boolean achou = false;
         for (int i = 0; i < papelMoeda.length && !achou; i++) {
@@ -39,19 +40,11 @@ Severidade: média
     }      
 
 Classe: TicketMachine 
-Falta método setSaldo()na classe TicketMachine
-Categoria: omissão
-Severidade: alta
-
-    public void setSaldo(int saldo) {
-        this.saldo = saldo;
-    }
-
-Classe: TicketMachine 
 Se cliente não souber que deve solicitar o troco, não receberá de volta o dinheiro. Deve haver uma mensagem avisando.
 Categoria: omissão
 Severidade: alta
 
+Correção:
     public String imprimir() throws SaldoInsuficienteException {
         if (saldo < valor) {
             throw new SaldoInsuficienteException();
@@ -69,8 +62,8 @@ Classe: TicketMachine
 O Caso de Uso solicitar Bilhete, não está de acordo com o que é descrito em seu documento, e nem com seu objetivo, o que ele proporciona é a visualização do Saldo
 Categoria: Insistência
 Severidade: Média
-Correção:
 
+Correção:
 class Bilhete {    
         
     protected int bilhete;      
@@ -97,11 +90,21 @@ public void inserir(int quantia) throws PapelMoedaInvalidaException {
         this.saldo += quantia;
     }
 
+Classe: TicketMachine 
+Falta método setSaldo()na classe TicketMachine
+Categoria: omissão
+Severidade: alta
 
-Classe > TicketMachine
+Correção:
+    public void setSaldo(int saldo) {
+        this.saldo = saldo;
+    }
+
+Classe: TicketMachine
 O sistema não atende aos requisitos, não informa ao usuário se o saldo é insuficiente para compra de cartão.
 Categoria: Comissão
 Severidade: Alta
+
 Correção:
 public String imprimir() throws SaldoInsuficienteException {
         if (saldo < valor) {
@@ -115,10 +118,11 @@ public String imprimir() throws SaldoInsuficienteException {
     }
 
 
-Classe > TicketMachine
+Classe: TicketMachine
 O sistema não atende aos requisitos, deveria reiniciar a nova tela quando a nota fosse retirada, mas ela não tem essa validação.
 Categoria: Comissão
 Severidade: Alta
+
 Correção:
 public void inserir(int amount) throws PapelMoedaInvalidaException {
         boolean achou = false;
@@ -148,9 +152,7 @@ public void inserir(int amount) throws PapelMoedaInvalidaException {
             System.out.println("O saldo atual é: " + saldo);
         }
     }
-   .
-   .
-   .
+   
 void reembolso(int i){
         papelMoeda[i]--;
     }
