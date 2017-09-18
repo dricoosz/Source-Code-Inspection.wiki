@@ -66,6 +66,7 @@ _Se cliente não souber que deve solicitar o troco, não receberá de volta o di
 
 
 **Correção:**
+
   `  public String imprimir() throws SaldoInsuficienteException {`
         `if (saldo < valor) {`
             `throw new SaldoInsuficienteException();`
@@ -91,6 +92,7 @@ _O Caso de Uso solicitar Bilhete, não está de acordo com o que é descrito em 
 
 
 **Correção:**
+
 `class Bilhete {    `
         
     `protected int bilhete;      `
@@ -129,6 +131,7 @@ _Falta método setSaldo()na classe TicketMachine_
 
 
 **Correção:**
+
    ` public void setSaldo(int saldo) {`
         `this.saldo = saldo;`
     `}`
@@ -145,6 +148,7 @@ _O sistema não atende aos requisitos, não informa ao usuário se o saldo é in
 
 
 **Correção:**
+
 `public String imprimir() throws SaldoInsuficienteException {`
         `if (saldo < valor) {`
             `System.out.println("O saldo é insuficiente!\n");`
@@ -168,6 +172,7 @@ _O sistema não atende aos requisitos, deveria reiniciar a nova tela quando a no
 
 
 **Correção:**
+
 `public void inserir(int amount) throws PapelMoedaInvalidaException {`
         `boolean achou = false;`
         `int dinheiro = -1;`
@@ -213,6 +218,7 @@ _Variável valor não recebe alteração durante a execução do loop imopactant
 
 
 **Correção:**
+
  `public Troco(int valor) {`
          `papeisMoeda = new PapelMoeda[5];`
          `int count = 0;`
@@ -234,6 +240,7 @@ _A variável de controle count é zerada ao final de cada bloco não permitindo 
 
 
 **Correção:**
+
  `papeisMoeda[5] = new PapelMoeda(100, count);`
         `//count = 0;`
          `while (valor % 50 != 0) {`
@@ -253,6 +260,7 @@ _O sistema necessita de um vetor com 6 posições para armazenar cada valor de m
 
 
 **Correção:**
+
   `public Troco(int valor) {`
          `papeisMoeda = new PapelMoeda[5];`
    `...`
@@ -269,6 +277,7 @@ _O sistema necessita de um vetor com 6 posições para armazenar cada valor de m
 
 
 **Correção:**
+
 ` ...`
   `papeisMoeda[1] = new PapelMoeda(5, count);`
          `while (valor % 2 != 0) {`
@@ -291,6 +300,7 @@ _Lógica de iteração errada pois o i adiciona valor saindo do limite do vetor 
 
 
 **Correção:**
+
 `public boolean hasNext() {`
    `for (int i = 6; i >= 0; i--) {`
  `...`
