@@ -1,26 +1,41 @@
 # Aqui encontra-se toda a documentação da atividade!
 
 (DOCUMENTAÇÃO)
+
 Inconsistência declaração casos de Uso
+
 SEVERIDADE:| MÉDIA
+
 TIPO DO PROBLEMA:| INCONSISTÊNCIA
+
 DESCRIÇÃO:| No caso de uso, o sistema sugere "Um único bilhete de transporte é impresso.", mas no diagrama é sugestivo uma quantidade de bilhete.
 
+
 ***
 
 (DOCUMENTAÇÃO) 
+
 INCONSISTÊNCIA CASO DE USO BILHETE UNICO
+
 SEVERIDADE:| MÉDIA
+
 TIPO DO PROBLEMA:| INCONSISTÊNCIA
+
 DESCRIÇÃO:| O Caso de Uso solicitar Bilhete, não está de acordo com o que é descrito em seu documento, e nem com seu objetivo, o que ele proporciona é a visualização do Saldo
 
+
 ***
 
 (DOCUMENTAÇÃO) 
+
 OMISSÃO CANCELAMENTO
+
 SEVERIDADE:| ALTA
+
 TIPO DO PROBLEMA:| OMISSÃO
+
 DESCRIÇÃO:| O sistema em momento algum, apresenta a opção de cancelamento e encerar a operação caso o usuário desista de realizar o procedimento.
+
 
 ***
 
@@ -196,7 +211,8 @@ _O sistema não atende aos requisitos, deveria reiniciar a nova tela quando a no
             `}`
             `throw new PapelMoedaInvalidaException();`
         `} else {`
-            `System.out.println("A nota de papel moeda $" + papelMoeda[dinheiro] + " foi aceita");`
+            `System.out.println("A nota de papel moeda $" + papelMoeda[dinheiro] + 
+                                " foi aceita");`
             `this.saldo += amount;`
             `System.out.println("O saldo atual é: " + saldo);`
         `}`
