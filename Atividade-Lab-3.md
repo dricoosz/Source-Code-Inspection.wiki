@@ -26,7 +26,8 @@ DESCRIÇÃO:| O sistema em momento algum, apresenta a opção de cancelamento e 
 
 # Aqui encontra-se todo o código da atividade
 
-**Classe:** TicketMachine 
+**Classe:** TicketMachine
+ 
 _Não existe mensagem de aviso de quanto o usuário deve inserir caso o valor dê inválido._
 **Categoria:** omissão
 **Severidade:* Média
