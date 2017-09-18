@@ -1,4 +1,4 @@
-# Aqui encontra-se toda a documentação da atividade!
+# Aqui encontra-se toda a documentação da atividade
 
 **(DOCUMENTAÇÃO)**
 
