@@ -82,7 +82,7 @@ _Se cliente não souber que deve solicitar o troco, não receberá de volta o di
 
 ***
 
-**Classe: **TicketMachine
+**Classe:** TicketMachine
 
 _O Caso de Uso solicitar Bilhete, não está de acordo com o que é descrito em seu documento, e nem com seu objetivo, o que ele proporciona é a visualização do Saldo_
 
@@ -121,7 +121,7 @@ _O Caso de Uso solicitar Bilhete, não está de acordo com o que é descrito em 
 
 ***
 
-**Classe: **TicketMachine 
+**Classe:** TicketMachine 
 
 _Falta método setSaldo()na classe TicketMachine_
 
@@ -208,7 +208,7 @@ _O sistema não atende aos requisitos, deveria reiniciar a nova tela quando a no
 
 ***
 
-**Classe: **Troco
+**Classe:** Troco
 
 _Variável valor não recebe alteração durante a execução do loop imopactanto a lógica do programa como todo pois não tinha andamento_
 
@@ -230,7 +230,7 @@ _Variável valor não recebe alteração durante a execução do loop imopactant
 
 ***
 
-**Classe: **Troco 
+**Classe:** Troco 
 
 _A variável de controle count é zerada ao final de cada bloco não permitindo que o valor seja passado para o próximo while_
 
