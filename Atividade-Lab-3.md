@@ -21,7 +21,7 @@ Não existe mensagem de aviso de quanto o usuário deve inserir caso o valor dê
 Categoria: omissão
 Severidade: média
 
-## Código Correção:
+Correção:
 public void inserir(int quantia) throws PapelMoedaInvalidaException {
         boolean achou = false;
         for (int i = 0; i < papelMoeda.length && !achou; i++) {
@@ -44,7 +44,7 @@ Se cliente não souber que deve solicitar o troco, não receberá de volta o din
 Categoria: omissão
 Severidade: alta
 
-## Código Correção:
+Correção:
     public String imprimir() throws SaldoInsuficienteException {
         if (saldo < valor) {
             throw new SaldoInsuficienteException();
@@ -63,7 +63,7 @@ O Caso de Uso solicitar Bilhete, não está de acordo com o que é descrito em s
 Categoria: Insistência
 Severidade: Média
 
-## Código Correção:
+Correção:
 class Bilhete {    
         
     protected int bilhete;      
@@ -95,7 +95,7 @@ Falta método setSaldo()na classe TicketMachine
 Categoria: omissão
 Severidade: alta
 
-## Código Correção:
+Correção:
     public void setSaldo(int saldo) {
         this.saldo = saldo;
     }
@@ -105,7 +105,7 @@ O sistema não atende aos requisitos, não informa ao usuário se o saldo é ins
 Categoria: Comissão
 Severidade: Alta
 
-## Código Correção:
+Correção:
 public String imprimir() throws SaldoInsuficienteException {
         if (saldo < valor) {
             System.out.println("O saldo é insuficiente!\n");
@@ -123,7 +123,7 @@ O sistema não atende aos requisitos, deveria reiniciar a nova tela quando a not
 Categoria: Comissão
 Severidade: Alta
 
-## Código Correção:
+Correção:
 public void inserir(int amount) throws PapelMoedaInvalidaException {
         boolean achou = false;
         int dinheiro = -1;
@@ -157,30 +157,39 @@ void reembolso(int i){
         papelMoeda[i]--;
     }
 
+***
+
 Classe: Troco
 Variável valor não recebe alteração durante a execução do loop imopactanto a lógica do programa como todo pois não tinha andamento
 Categoria: Controle e Desempenho
 Severidade: Alta
 
-public Troco(int valor) {
-        papeisMoeda = new PapelMoeda[5];
-        int count = 0;
-        while (valor % 100 != 0) {
-            count++;
-            valor--;
-        }
-       ...
+> public Troco(int valor) {
+>         papeisMoeda = new PapelMoeda[5];
+>         int count = 0;
+>         while (valor % 100 != 0) {
+>             count++;
+>             valor--;
+>         }
+>        ...
+
+
+***
 
 Classe: Troco 
 A variável de controle count é zerada ao final de cada bloco não permitindo que o valor seja passado para o próximo while
 Categoria: Computação
 Severidade: Alta
-papeisMoeda[5] = new PapelMoeda(100, count);
-        //count = 0;
-        while (valor % 50 != 0) {
-            count++;
-        }
-       ...
+
+> papeisMoeda[5] = new PapelMoeda(100, count);
+>         //count = 0;
+>         while (valor % 50 != 0) {
+>             count++;
+>         }
+>        ...
+
+
+***
 
 Classe: Troco 
 O sistema necessita de um vetor com 6 posições para armazenar cada valor de moeda. O Vetor foi inicializado com 7 posições
@@ -188,34 +197,43 @@ e somente 6 tratadas durante a lógica
 Categoria: Computação e Dados
 Severidade: Baixa
 
- public Troco(int valor) {
-        papeisMoeda = new PapelMoeda[5];
+>  public Troco(int valor) {
+>         papeisMoeda = new PapelMoeda[5];
 
-  ...
+>   ...
+
+
+***
 
 Classe: Troco 
 O sistema necessita de um vetor com 6 posições para armazenar cada valor de moeda. Somente 5 posições foram tratadas [6-1] fazendo com que a posição 0 seja null
 Categoria: Comissão e Dados
 Severidade: Média
 
-...
- papeisMoeda[1] = new PapelMoeda(5, count);
-        while (valor % 2 != 0) {
-            count++;
-            valor--;
-        }
-        papeisMoeda[0] = new PapelMoeda(2, count);
-    }
-...
+> ...
+>  papeisMoeda[1] = new PapelMoeda(5, count);
+>         while (valor % 2 != 0) {
+>             count++;
+>             valor--;
+>         }
+>         papeisMoeda[0] = new PapelMoeda(2, count);
+>     }
+> ...
+
+
+***
 
 Classe: Troco 
 Lógica de iteração errada pois o i adiciona valor saindo do limite do vetor não trazendo retorno no loop
 Categoria: Computação
 Severidade: Alta
 
-public boolean hasNext() {
-            for (int i = 6; i >= 0; i--) {
- ...
+> public boolean hasNext() {
+>             for (int i = 6; i >= 0; i--) {
+>  ...
+
+
+***
 
 Classe: Ticket Machine 
 Método não definido
