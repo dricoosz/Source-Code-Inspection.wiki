@@ -1,6 +1,6 @@
 # Aqui encontra-se toda a documentação da atividade!
 
-(DOCUMENTAÇÃO)
+**(DOCUMENTAÇÃO)**
 
 Inconsistência declaração casos de Uso
 
@@ -13,7 +13,7 @@ DESCRIÇÃO:| No caso de uso, o sistema sugere "Um único bilhete de transporte 
 
 ***
 
-(DOCUMENTAÇÃO) 
+**(DOCUMENTAÇÃO)**
 
 INCONSISTÊNCIA CASO DE USO BILHETE UNICO
 
@@ -26,7 +26,7 @@ DESCRIÇÃO:| O Caso de Uso solicitar Bilhete, não está de acordo com o que é
 
 ***
 
-(DOCUMENTAÇÃO) 
+**(DOCUMENTAÇÃO)** 
 
 OMISSÃO CANCELAMENTO
 
